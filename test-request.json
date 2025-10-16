@@ -1,0 +1,18 @@
+{
+  "time": "2025-10-17T14:30:00Z",
+  "people": [
+    {
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com"
+    },
+    {
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com"
+    },
+    {
+      "name": "Charlie Davis",
+      "email": "charlie.davis@example.com"
+    }
+  ]
+}
+
